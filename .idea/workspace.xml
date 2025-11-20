@@ -4,7 +4,251 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36efca87-1a46-434d-bfe6-b50e5c85f747" name="Changes" comment="" />
+    <list default="true" id="36efca87-1a46-434d-bfe6-b50e5c85f747" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/TaskFLOW.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/BackendApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/Mermaid UML class diagram.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/Mermaid_script" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/UML Diagram Inteliij.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/controller/AdminController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/controller/AppointmentController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/controller/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/exceptions/InvalidAppointmentException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/exceptions/NotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/model/Appointment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/model/Reminder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/model/ServiceType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/model/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/security/CustomUserDetailsService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/security/JwtFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/security/JwtUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/security/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/service/AppointmentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/service/ReminderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/service/ReminderServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/storage/DataStorage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/storage/FileStorage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/com/taskflow/storage/UserStorage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/data/appointments.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/resources/data/users.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/test/java/com/taskflow/BackendApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/public/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/public/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/public/logo192.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/public/logo512.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/public/manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/public/robots.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/App.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/auth.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/static/Base.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/static/Dashboard.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/static/Form.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/static/Landing.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/static/Navbar.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/static/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/templates/AppointmentForm.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/templates/Dashboard.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/templates/Landing.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/templates/Login.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/templates/Navbar.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/templates/Register.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/.package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/cookie/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/cookie/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/cookie/dist/index.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/cookie/dist/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/cookie/dist/index.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/cookie/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-client.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-client.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-profiling.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-profiling.profiling.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server-legacy.browser.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server-legacy.browser.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server-legacy.node.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server-legacy.node.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.browser.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.browser.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.bun.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.bun.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.edge.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.edge.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.node.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-server.node.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-test-utils.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom-test-utils.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom.react-server.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/cjs/react-dom.react-server.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/client.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/client.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/profiling.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/profiling.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/react-dom.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/server.browser.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/server.bun.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/server.edge.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/server.node.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/server.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/static.browser.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/static.edge.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/static.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/static.node.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/static.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-dom/test-utils.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router-dom/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router-dom/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router-dom/dist/index.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router-dom/dist/index.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router-dom/dist/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router-dom/dist/index.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router-dom/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/LICENSE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/browser-DM83uryY.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/browser-DfMfSvsC.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/chunk-FQEOJFGW.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/chunk-IXESJAGJ.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/chunk-JG3XND5A.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/chunk-UIGDSWPH.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/chunk-VNR6V74N.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/dom-export.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/dom-export.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/dom-export.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/dom-export.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server-client-B0vnxMMk.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server-client-BSxMvS7Z.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server-client.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server-client.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server-client.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server-client.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index-react-server.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/index.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/instrumentation-iAqbU5Q4.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/lib/types/internal.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/lib/types/internal.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/lib/types/internal.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/lib/types/internal.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/register-_G476ptB.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/register-c-dooqKE.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/development/router-DIAPGK5f.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/browser-DM83uryY.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/browser-DfMfSvsC.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/chunk-CWEARR4H.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/chunk-EAE7427A.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/chunk-ERPFE3MR.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/chunk-RZ6LZWMW.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/chunk-TPBVZP6U.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/dom-export.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/dom-export.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/dom-export.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/dom-export.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server-client-B0vnxMMk.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server-client-BSxMvS7Z.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server-client.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server-client.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server-client.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server-client.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index-react-server.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/index.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/instrumentation-iAqbU5Q4.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/lib/types/internal.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/lib/types/internal.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/lib/types/internal.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/lib/types/internal.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/register-_G476ptB.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/register-c-dooqKE.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/dist/production/router-DIAPGK5f.d.mts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react-router/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-compiler-runtime.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-compiler-runtime.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-compiler-runtime.profiling.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-dev-runtime.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-dev-runtime.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-dev-runtime.profiling.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-dev-runtime.react-server.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-dev-runtime.react-server.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-runtime.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-runtime.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-runtime.profiling.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-runtime.react-server.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react-jsx-runtime.react-server.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react.react-server.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/cjs/react.react-server.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/compiler-runtime.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/jsx-dev-runtime.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/jsx-dev-runtime.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/jsx-runtime.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/jsx-runtime.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/react/react.react-server.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler-unstable_mock.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler-unstable_mock.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler-unstable_post_task.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler-unstable_post_task.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler.native.development.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler.native.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/cjs/scheduler.production.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/index.native.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/unstable_mock.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/scheduler/unstable_post_task.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/set-cookie-parser/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/set-cookie-parser/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/set-cookie-parser/lib/set-cookie.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/node_modules/set-cookie-parser/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -51,6 +295,7 @@
     "Application.TestValidation.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
@@ -68,6 +313,7 @@
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "vcs.Git",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   },
@@ -109,11 +355,22 @@
       <workItem from="1762208814809" duration="2440000" />
       <workItem from="1762292267655" duration="908000" />
       <workItem from="1763605178412" duration="144000" />
-      <workItem from="1763605399225" duration="325000" />
+      <workItem from="1763605399225" duration="643000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
