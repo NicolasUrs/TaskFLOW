@@ -28,7 +28,7 @@ public class ReminderServiceImpl implements ReminderService {
         DateTimeFormatter f = DateTimeFormatter.ofPattern("HH:mm");
         String timeFormatted = appointment.getDateTime().format(f);
 
-        System.out.println("🔔 Reminder for appointment: " +
+        System.out.println("Reminder for appointment: " +
                 appointment.getService() +
                 " | User: " + appointment.getUser().getEmail() +
                 " | at: " + timeFormatted);
@@ -36,7 +36,7 @@ public class ReminderServiceImpl implements ReminderService {
 
     @Override
     public void scheduleReminder(Appointment appointment, LocalDateTime time) {
-        System.out.println("📅 Reminder booked at: " + time +
+        System.out.println("Reminder booked at: " + time +
                 "for: " + appointment.getService());
     }
 
@@ -51,7 +51,7 @@ public class ReminderServiceImpl implements ReminderService {
 
             LocalDateTime appointmentTime = a.getDateTime().withSecond(0).withNano(0);
 
-            //Reminder (at exact hour[now])
+            //Reminder at exact hour[now]
             if (appointmentTime.equals(now) && !sentImmediateReminders.contains(a.getId())) {
                 sendReminder(a);
                 sentImmediateReminders.add(a.getId());

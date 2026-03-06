@@ -2,8 +2,8 @@ package com.taskflow.service;
 
 import com.taskflow.exceptions.NotFoundException;
 import com.taskflow.model.User;
+import com.taskflow.dao.UserDao;
 import com.taskflow.security.JwtUtils;
-import com.taskflow.storage.UserStorage;
 import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Lazy;
@@ -16,27 +16,22 @@ import java.util.Optional;
 @Service
 public class UserService {
 
-    @Autowired
-    private UserStorage userStorage;
+    private final UserDao userDao;
+    private final PasswordEncoder passwordEncoder;
+    private final JwtUtils jwtUtils;
+    private final AppointmentService appointmentService;
 
-    private List<User> users;
-
-    @Autowired
-    @Lazy
-    private PasswordEncoder passwordEncoder;
-
-    @Autowired
-    private JwtUtils jwtUtils;
-
-    @Autowired
-    private AppointmentService appointmentService;
-
-    @PostConstruct
-    public void init() {
-        this.users = userStorage.loadUsers();
+    public UserService(UserDao userDao,
+                       PasswordEncoder passwordEncoder,
+                       JwtUtils jwtUtils,
+                       AppointmentService appointmentService) {
+        this.userDao = userDao;
+        this.passwordEncoder = passwordEncoder;
+        this.jwtUtils = jwtUtils;
+        this.appointmentService = appointmentService;
     }
 
-    //  REGISTER
+    // REGISTER
     public void register(User user) {
 
         if (user == null)
@@ -46,47 +41,43 @@ public class UserService {
         if (user.getEmail() != null) user.setEmail(user.getEmail().trim());
         if (user.getName() != null) user.setName(user.getName().trim());
 
-        // NAME VAL.
+        // NAME
         if (user.getName() == null || user.getName().isBlank())
             throw new IllegalArgumentException("Name cannot be empty!");
 
-        // EMAIL VALIDATION (via regex)
+        // EMAIL
         if (user.getEmail() == null ||
                 !user.getEmail().matches("^[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+$"))
             throw new IllegalArgumentException("Invalid email format!");
 
-        // DUPLICATE EMAIL CHECK
-        if (users.stream().anyMatch(u -> u.getEmail().equalsIgnoreCase(user.getEmail())))
+        // DUPLICATE EMAIL (DB)
+        if (userDao.findByEmail(user.getEmail()).isPresent())
             throw new IllegalArgumentException("Email already registered!");
 
-        // PASSWORD VAL.
+        // PASSWORD
         if (user.getPassword() == null || user.getPassword().length() < 6)
             throw new IllegalArgumentException("Password too short!");
 
         if (user.getPassword().contains(" "))
             throw new IllegalArgumentException("Password cannot contain spaces!");
 
-        // ROLE VAL.
+        // ROLE
         if (user.getRole() == null || user.getRole().isBlank())
             user.setRole("USER");
 
         if (!user.getRole().equals("USER") && !user.getRole().equals("ADMIN"))
             throw new IllegalArgumentException("Invalid role!");
 
-        // USER ID
-        user.setId(users.size() + 1);
-
         // ENCODE PASSWORD
         user.setPassword(passwordEncoder.encode(user.getPassword()));
 
-        // SAVE USER
-        users.add(user);
-        userStorage.saveUsers(users);
+        // SAVE USER (DB)
+        userDao.create(user);
 
-        System.out.println("✅ Registered user: " + user.getEmail());
+        System.out.println("Registered user: " + user.getEmail());
     }
 
-    //  LOGIN
+    // LOGIN
     public String login(String email, String password) {
 
         if (email == null || email.isBlank())
@@ -95,59 +86,46 @@ public class UserService {
         if (password == null || password.isBlank())
             throw new IllegalArgumentException("Password required!");
 
-        User existing = users.stream()
-                .filter(u -> u.getEmail().equalsIgnoreCase(email))
-                .findFirst()
+        User existing = userDao.findByEmail(email)
                 .orElseThrow(() -> new RuntimeException("User not found."));
 
         if (!passwordEncoder.matches(password, existing.getPassword()))
             throw new RuntimeException("Invalid password.");
 
-        System.out.println("🔑 Login successful for " + email);
+        System.out.println("Login successful for " + email);
         return jwtUtils.generateToken(existing.getEmail());
     }
 
-    //  DELETE USER
+    // DELETE USER
     public boolean deleteUser(String email, String requestedBy, String role) {
 
-        Optional<User> target = users.stream()
-                .filter(u -> u.getEmail().equalsIgnoreCase(email))
-                .findFirst();
-
-        if (target.isEmpty())
-            throw new NotFoundException("User with email " + email + " not found.");
+        if (email == null || email.isBlank())
+            throw new IllegalArgumentException("Email cannot be empty!");
 
         boolean isAdmin = "ADMIN".equalsIgnoreCase(role);
-        boolean isSelf = requestedBy.equalsIgnoreCase(email);
+        boolean isSelf = requestedBy != null && requestedBy.equalsIgnoreCase(email);
 
         if (!isAdmin && !isSelf)
             throw new SecurityException("You are not allowed to delete this user.");
 
-        users.remove(target.get());
-        userStorage.saveUsers(users);
+        boolean deleted = userDao.deleteByEmail(email);
+        if (!deleted)
+            throw new NotFoundException("User with email " + email + " not found.");
 
+        // delete appointments owned by that user
         appointmentService.deleteAppointmentsByUser(email);
 
-        System.out.println("🗑️ User " + email + " deleted by " + requestedBy);
+        System.out.println("🗑User " + email + " deleted by " + requestedBy);
         return true;
     }
 
     // FIND USER
     public User findByEmail(String email) {
-        return users.stream()
-                .filter(u -> u.getEmail().equalsIgnoreCase(email))
-                .findFirst()
-                .orElse(null);
+        return userDao.findByEmail(email).orElse(null);
     }
 
     // LIST ALL USERS
     public List<User> getAllUsers() {
-        return users;
-    }
-
-    // RELOAD FILE
-    public void reloadfromFile() {
-        this.users = userStorage.loadUsers();
-        System.out.println("🔄 Users reloaded from file.");
+        return userDao.findAll();
     }
 }

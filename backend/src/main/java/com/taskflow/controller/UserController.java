@@ -21,7 +21,7 @@ public class UserController {
     @Autowired
     private JwtUtils jwtUtils;
 
-    //Returns all users (only for admin!)
+    //Returns all users (only for admin)
     @GetMapping
     public List<User> getAllUsers(@RequestHeader("Authorization") String tokenHeader) {
         String token = tokenHeader.replace("Bearer ", "");

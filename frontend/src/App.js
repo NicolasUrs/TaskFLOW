@@ -4,6 +4,8 @@ import Landing from "./templates/Landing";
 import Login from "./templates/Login";
 import Register from "./templates/Register";
 import Dashboard from "./templates/Dashboard";
+import ForgotPassword from "./templates/ForgotPassword";
+import ResetPassword from "./templates/ResetPassword";
 import { isLoggedIn } from "./auth";
 
 function Protected({ children }) {
@@ -16,6 +18,8 @@ export default function App() {
       <Route path="/" element={<Landing />} />
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/reset-password" element={<ResetPassword />} />
       <Route
         path="/app"
         element={

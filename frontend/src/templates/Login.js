@@ -55,6 +55,11 @@ export default function Login() {
       <p className="muted">
         Don’t have an account? <Link to="/register">Register</Link>
       </p>
+      <p className="muted">
+        Want to change the password? 
+        <br></br>
+        <Link to="/forgot-password">Forgot password?</Link>
+      </p>
     </div>
   );
 }

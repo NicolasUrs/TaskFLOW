@@ -81,7 +81,7 @@ public class AppointmentController {
                     .body(Map.of("error", e.getMessage()));
         }
     }
-
+    //Delete appointment
     @DeleteMapping("/{id}")
     public ResponseEntity<?> deleteAppointment(
             @RequestHeader("Authorization") String tokenHeader,
